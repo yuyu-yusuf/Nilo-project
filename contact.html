@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NILO — Contact</title>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVIGATION BAR (same on every page) -->
+  <div class="navbar">
+    <a href="index.html" class="logo">NILO</a>
+    <div class="menu">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="shop.html">Shop</a>
+      <a href="blog.html">Blog</a>
+      <a href="faq.html">FAQ</a>
+      <a href="contact.html" class="active">Contact</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="shop.html#cart" class="nav-button">🛒 Cart (<span class="cart-count">0</span>)</a>
+    </div>
+  </div>
+
+  <!-- PAGE TITLE -->
+  <div class="page-hero">
+    <h1>SAY <span class="gradient">HELLO</span></h1>
+    <p>Questions, orders or ideas? Write to us.</p>
+  </div>
+
+  <!-- CONTACT -->
+  <div class="contact">
+
+    <!-- The form calls sendMessage() in script.js -->
+    <form class="contact-form" onsubmit="sendMessage(event)">
+      <input type="text" placeholder="Your name" required>
+      <input type="email" placeholder="Your email" required>
+      <textarea rows="5" placeholder="Your message" required></textarea>
+      <button type="submit" class="button">Send message</button>
+      <p id="form-message"></p>
+    </form>
+
+    <div class="contact-info">
+      <h3>📍 CAIRO, EGYPT</h3>
+      <h3>✉️ hello@nilo.eg</h3>
+      <h3>📸 @nilo.soda</h3>
+    </div>
+
+  </div>
+
+  <!-- FOOTER (same on every page) -->
+  <div class="footer">
+    <div class="logo">NILO</div>
+    <p>
+      <a href="about.html">About</a> ·
+      <a href="faq.html">FAQ</a> ·
+      <a href="contact.html">Contact</a> ·
+      <a href="privacy.html">Privacy</a>
+    </p>
+    <p>Coming soon to Cairo · © 2026</p>
+  </div>
+
+  <!-- JavaScript for the cart and the contact form -->
+  <script src="script.js"></script>
+</body>
+</html>

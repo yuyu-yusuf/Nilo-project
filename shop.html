@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NILO — Shop</title>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVIGATION BAR (same on every page) -->
+  <div class="navbar">
+    <a href="index.html" class="logo">NILO</a>
+    <div class="menu">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="shop.html" class="active">Shop</a>
+      <a href="blog.html">Blog</a>
+      <a href="faq.html">FAQ</a>
+      <a href="contact.html">Contact</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="shop.html#cart" class="nav-button">🛒 Cart (<span class="cart-count">0</span>)</a>
+    </div>
+  </div>
+
+  <!-- PAGE TITLE -->
+  <div class="page-hero">
+    <h1>THE <span class="gradient">SHOP</span></h1>
+    <p>Every can: 330 ml · no added sugar · prebiotic fibre.</p>
+  </div>
+
+  <!-- PRODUCTS: each button calls addToCart(button, name, price) from script.js -->
+  <div class="section">
+    <div class="cards">
+
+      <div class="product">
+        <div class="mini-can pink"></div>
+        <h3>KARKADEH</h3>
+        <p>Hibiscus, a little tart.</p>
+        <p class="price">45 EGP</p>
+        <button class="add-btn" onclick="addToCart(this, 'Karkadeh', 45)">Add to cart</button>
+      </div>
+
+      <div class="product">
+        <div class="mini-can orange"></div>
+        <h3>MANGO</h3>
+        <p>Summer in a can.</p>
+        <p class="price">45 EGP</p>
+        <button class="add-btn" onclick="addToCart(this, 'Mango', 45)">Add to cart</button>
+      </div>
+
+      <div class="product">
+        <div class="mini-can green"></div>
+        <h3>LEMON MINT</h3>
+        <p>Fresh and sparkling.</p>
+        <p class="price">45 EGP</p>
+        <button class="add-btn" onclick="addToCart(this, 'Lemon Mint', 45)">Add to cart</button>
+      </div>
+
+      <div class="product">
+        <div class="mini-can guava"></div>
+        <h3>GUAVA</h3>
+        <p>Sweet and very Egyptian.</p>
+        <p class="price">45 EGP</p>
+        <button class="add-btn" onclick="addToCart(this, 'Guava', 45)">Add to cart</button>
+      </div>
+
+      <div class="product">
+        <div class="mini-can purple"></div>
+        <h3>MIX PACK</h3>
+        <p>6 cans, all flavours.</p>
+        <p class="price">250 EGP</p>
+        <button class="add-btn" onclick="addToCart(this, 'Mix Pack (6)', 250)">Add to cart</button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- CART: script.js fills "cart-items" and "cart-total" -->
+  <div class="section" id="cart">
+    <h2>YOUR <span class="gradient">CART</span></h2>
+    <div class="cart-box">
+      <div id="cart-items"></div>
+      <p class="cart-total">Total: <span id="cart-total">0</span> EGP</p>
+      <button class="button" onclick="checkout()">Checkout</button>
+      <p id="cart-message"></p>
+    </div>
+  </div>
+
+  <!-- FOOTER (same on every page) -->
+  <div class="footer">
+    <div class="logo">NILO</div>
+    <p>
+      <a href="about.html">About</a> ·
+      <a href="faq.html">FAQ</a> ·
+      <a href="contact.html">Contact</a> ·
+      <a href="privacy.html">Privacy</a>
+    </p>
+    <p>Coming soon to Cairo · © 2026</p>
+  </div>
+
+  <!-- JavaScript for the cart and the contact form -->
+  <script src="script.js"></script>
+</body>
+</html>
